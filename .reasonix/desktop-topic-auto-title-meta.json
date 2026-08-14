@@ -1,0 +1,20 @@
+{
+  "topic_20260813-024743_359ddcd7923750ff": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "8883f6c752106d54",
+    "updatedAt": 1786590126185
+  },
+  "topic_20260813-025347_b85bb37a45a484b0": {
+    "stage": 1,
+    "userTurns": 1,
+    "basisHash": "a8d3013ceaa6e7db",
+    "updatedAt": 1786589711519
+  },
+  "topic_20260813-031950_b62cd7eb8f3db114": {
+    "stage": 3,
+    "userTurns": 4,
+    "basisHash": "9f03e834fe560de9",
+    "updatedAt": 1786591598341
+  }
+}
