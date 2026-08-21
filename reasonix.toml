@@ -1,2 +1,5 @@
-[permissions]
-allow = ["Bash=echo \"===TOOLS ON THIS MACHINE===\" && (uv --version 2>/dev/null || echo \"uv: NOT FOUND\") && (ffmpeg -version 2>/dev/null | head -1 || echo \"ffmpeg: NOT FOUND\") && node --version && echo \"===RELEASES RETRY===\" && curl -s \"https://api.github.com/repos/QwenLM/Qwen-MM-Plugins/releases?per_page=2\" | head -20"]
+# Reasonix workspace — Github_Repo (hub đánh giá skill)
+# File này dành cho cấu hình Reasonix của workspace.
+# Thêm quyền (permissions) cụ thể khi cần, ví dụ:
+# [permissions]
+# allow = ["Read", "Bash(git:*)"]
